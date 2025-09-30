@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography - Robarto Firmino</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-camera"></i> PHOTOGRAPHY
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#gallery">GALLERY</a></li>
+                    <li><a href="#about-us">ABOUT</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <span class="yellow-line"></span>
+                <p class="greeting">Welcome to our World!</p>
+                <h1 class="name">Capturing Moments, Creating Art</h1>
+                <p class="profession">A Collection of Stunning Photography</p>
+                <p class="description">Explore our diverse portfolio, where every image tells a unique story. We specialize in bringing your vision to life through the lens, capturing beauty in every detail.</p>
+                <a href="#gallery" class="btn-hire-me">VIEW GALLERY</a>
+            </div>
+            <div class="hero-image">
+                <!-- Image will be set as background in CSS -->
+            </div>
+        </div>
+    </section>
+
+    <section class="recent-work-section">
+        <div class="container">
+            <span class="yellow-line"></span>
+            <h2>RECENT WORK</h2>
+            <p class="work-description">This exhibition presents photography attuned to this consciousness, photography from the world. from life as it is—in all its complicated wonder—in the twenty-first-century United States.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/img1.jpg" alt="Gallery Image 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/img2.jpg" alt="Gallery Image 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/img3.jpeg" alt="Gallery Image 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/img5.jpeg" alt="Gallery Image 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/img6.webp" alt="Gallery Image 5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-us" class="about-section">
+        <div class="container">
+            <span class="yellow-line"></span>
+            <h2>ABOUT US</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>Founded in 2015, PixelLens Photography has been dedicated to capturing life's most precious moments. Our team of professional photographers brings years of experience and a passion for creating stunning visual stories.</p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>We believe that every moment deserves to be captured beautifully. Our mission is to provide exceptional photography services that preserve your memories in the most artistic and meaningful way possible.</p>
+                    
+                    <h3>Why Choose Us</h3>
+                    <ul>
+                        <li>Professional and experienced photographers</li>
+                        <li>State-of-the-art equipment</li>
+                        <li>Personalized approach to each project</li>
+                        <li>High-quality prints and digital delivery</li>
+                        <li>Competitive pricing</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="images/img7.webp" alt="Our Studio">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="portfolio-section">
+        <div class="container">
+            <span class="yellow-line"></span>
+            <h2>OUR PORTFOLIO</h2>
+            <p class="work-description">Explore our finest photography collections across various categories.</p>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="nature">
+                    <img src="images/img8.webp" alt="Mountain Landscape">
+                    <div class="gallery-overlay">
+                        <h3>Mountain Landscape</h3>
+                        <p>Nature Photography</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <img src="images/img9.webp" alt="Professional Portrait">
+                    <div class="gallery-overlay">
+                        <h3>Professional Portrait</h3>
+                        <p>Portrait Photography</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wedding">
+                    <img src="images/img10.jpeg" alt="Wedding Ceremony">
+                    <div class="gallery-overlay">
+                        <h3>Wedding Ceremony</h3>
+                        <p>Wedding Photography</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="images/img12.jpeg" alt="Forest Path">
+                    <div class="gallery-overlay">
+                        <h3>Forest Path</h3>
+                        <p>Nature Photography</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <img src="images/img11.jpeg" alt="Family Portrait">
+                    <div class="gallery-overlay">
+                        <h3>Family Portrait</h3>
+                        <p>Portrait Photography</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wedding">
+                    <img src="images/img.jpeg" alt="Wedding Reception">
+                    <div class="gallery-overlay">
+                        <h3>Wedding Reception</h3>
+                        <p>Wedding Photography</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <span class="yellow-line"></span>
+            <h2>GET IN TOUCH</h2>
+            <p class="work-description">Let's Create Something Beautiful Together.</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Photography Street<br>Kochi, Kerala 683515</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+91 9847607733</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>meenakshimeenu9847@gamil.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-pin"></i>
+                        <p>DIGIPIN: <a href="https://dac.indiapost.gov.in/mydigipin/home/MC5-2K9-5KJP" target="_blank">MC5-2K9-5KJP</a></p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Monday - Friday: 9am - 6pm<br>Saturday: 10am - 4pm</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="wedding">Wedding Photography</option>
+                                <option value="portrait">Portrait Photography</option>
+                                <option value="nature">Nature Photography</option>
+                                <option value="event">Event Photography</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-hire-me">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.206583918903!2d76.26947211479836!3d9.981881692881267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d507b97c83f%3A0x6b8256a9a7a9221c!2sKochi%2C%20Kerala%2C%20India!5e0!3m2!1sen!2sus!4v1678901234567!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 PixelLens Photography. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script>
+        // Simple filter functionality for portfolio
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                const filter = button.getAttribute('data-filter');
+                document.querySelectorAll('.portfolio-section .gallery-item').forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html> 
